@@ -3,10 +3,10 @@
   "appId": "arcane.windows",
   "platform": "windows",
   "arch": "x64",
-  "versionName": "1.0.91",
-  "versionCode": 87,
-  "notes": "## 1.0.91\r\n\r\n  ### 日志：\r\n    1、修复已知bug，新增未知bug。\r\n    2、开启弹幕服务后，播放页的弹幕搜索页优化。\r\n    3、站源订阅可以添加常用搜索站源，选集详情页那可以切换。\r\n    \r\n\r\n  \r\n  ",
-  "zipUrl": "https://github.com/piaoyizy/ArcaneWindows-Releases/releases/download/windows-87/arcane-Windows-1.0.91-update.zip",
-  "sha256": "38eb69602476e5c6637c8f6eaddb6804ce9a6a534418c60294ab021161706865",
-  "sizeBytes": 9382477
+  "versionName": "1.0.92",
+  "versionCode": 88,
+  "notes": "## 1.0.92\r\n\r\n  ### 日志：\r\n    1、修复已知bug，新增未知bug。\r\n\r\n    \r\n\r\n  \r\n  ",
+  "zipUrl": "https://github.com/piaoyizy/ArcaneWindows-Releases/releases/download/windows-88/arcane-Windows-1.0.92-update.zip",
+  "sha256": "5a6adc016a4dbadc2edd7d797d2c279c404202d59dca0242aa14040cad8fd9ac",
+  "sizeBytes": 9366021
 }
