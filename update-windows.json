@@ -3,10 +3,10 @@
   "appId": "arcane.windows",
   "platform": "windows",
   "arch": "x64",
-  "versionName": "1.1.07",
-  "versionCode": 106,
-  "notes": "## 1.1.07\r\n\r\n  ### 日志：\r\n    1、修复已知bug，新增未知bug。\r\n\r\n    \r\n\r\n  \r\n  ",
-  "zipUrl": "https://github.com/piaoyizy/ArcaneWindows-Releases/releases/download/windows-106/arcane-Windows-1.1.07-update.zip",
-  "sha256": "ecaf4f21b05f9402caa3293df3da2ba21476eecd6e12cdf5943d64648e0ea6bc",
-  "sizeBytes": 9269916
+  "versionName": "1.1.08",
+  "versionCode": 107,
+  "notes": "## 1.1.08\r\n\r\n  ### 日志：\r\n    1、修复已知bug，新增未知bug。\r\n    2、播放设置---老板键。\r\n\r\n    \r\n\r\n  \r\n  ",
+  "zipUrl": "https://github.com/piaoyizy/ArcaneWindows-Releases/releases/download/windows-107/arcane-Windows-1.1.08-update.zip",
+  "sha256": "cdbb4965cfd4763dc75bf8feb0b89c571070e57bc42928947ccddb54b2912d3a",
+  "sizeBytes": 9269577
 }
