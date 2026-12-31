@@ -3,10 +3,10 @@
   "appId": "arcane.windows",
   "platform": "windows",
   "arch": "x64",
-  "versionName": "1.1.13",
-  "versionCode": 112,
-  "notes": "## 1.1.13\r\n\r\n  ### 日志：\r\n    1、修复已知bug，新增未知bug。\r\n    2、播放设置---牛马键。\r\n\r\n    \r\n\r\n  \r\n  ",
-  "zipUrl": "https://github.com/piaoyizy/ArcaneWindows-Releases/releases/download/windows-112/arcane-Windows-1.1.13-update.zip",
-  "sha256": "18392dc031b1ebd1e9cda8fac31b0a9b793861b8201845e6a3847b3d6612f819",
-  "sizeBytes": 11405154
+  "versionName": "1.1.14",
+  "versionCode": 113,
+  "notes": "## 1.1.14\r\n\r\n  ### 日志：\r\n    1、修复已知bug，新增未知bug。\r\n    2、播放设置---牛马键。\r\n\r\n    \r\n\r\n  \r\n  ",
+  "zipUrl": "https://github.com/piaoyizy/ArcaneWindows-Releases/releases/download/windows-113/arcane-Windows-1.1.14-update.zip",
+  "sha256": "abd9812e8fccb536241afe767eadd304d0e564320265683553dd34cef292d1aa",
+  "sizeBytes": 11391435
 }
